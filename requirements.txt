@@ -1,0 +1,3 @@
+openai==1.95.1
+dashscope==1.23.8
+kivy==2.3.1
